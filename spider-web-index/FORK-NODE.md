@@ -7,5 +7,6 @@
 - Upstream source (reference only): `XiaoYouChR/Ghost-Downloader-3`
 - PR target: this repository's own `main` branch only.
 - Upstream PR: **NOT OPENED**.
-- Scope: documentation-only lineage record; no runtime integration or deployment claim.
+- Upstream license: GPL-3.0, verified from upstream LICENSE: https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/main/LICENSE.
+- Scope: documentation-only lineage record; no source code or original README changed.
 - State at creation: OPEN / UNMERGED.
